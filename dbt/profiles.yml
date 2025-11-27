@@ -1,0 +1,25 @@
+ecommerce:
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: ecommerce_user
+      password: ecommerce_password
+      dbname: ecommerce_raw
+      schema: staging
+      threads: 4
+      keepalives_idle: 0
+    
+    prod:
+      type: postgres
+      host: prod-db-host
+      port: 5432
+      user: ecommerce_user
+      password: ecommerce_password
+      dbname: ecommerce_prod
+      schema: marts
+      threads: 8
+      keepalives_idle: 0
+  
+  target: dev

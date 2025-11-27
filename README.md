@@ -353,11 +353,6 @@ Este es un proyecto académico/integrador. Para contribuir:
 4. Push: `git push origin feature/tu-feature`
 5. Crear Pull Request
 
----
-
-## 📄 Licencia
-
-MIT License - Ver archivo LICENSE
 
 ---
 
@@ -365,10 +360,10 @@ MIT License - Ver archivo LICENSE
 
 | Hito | Fecha | Estado |
 |-----|-------|--------|
-| Avance 1 - Carga y Exploración | Hoy | ✅ En Progreso |
-| Avance 2 - Modelado Dimensional | +2 semanas | ⏳ Pendiente |
-| Avance 3 - DBT y Transformaciones | +4 semanas | ⏳ Pendiente |
-| Presentación Final | +6 semanas | ⏳ Pendiente |
+| Avance 1 - Carga y Exploración | 24/11/2025 | Finalizado |
+| Avance 2 - Modelado Dimensional | 26/11/2025 | Finalizado |
+| Avance 3 - DBT y Transformaciones | 27/11/2025| Finalizado |
+
 
 ---
 
@@ -383,5 +378,5 @@ MIT License - Ver archivo LICENSE
 ---
 
 **Last Updated**: Noviembre 2025
-**Mantenedor**: Tu Nombre
+**Mantenedor**: Marcelo Adrian Sosa
 **Estado**: 🟢 Activo

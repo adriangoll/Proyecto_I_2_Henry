@@ -467,6 +467,6 @@ Se ha logrado **cargar exitosamente 11 fuentes de datos CSV** en una base de dat
 
 ---
 
-**Elaborado por**: Ingeniero de Datos  
+**Elaborado por**: Marcelo Adrian Sosa 
 **Validado**: ✅ Listo para Avance 2  
 **Última actualización**: Noviembre 2025
